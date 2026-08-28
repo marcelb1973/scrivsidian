@@ -39,7 +39,7 @@ export default class ImportModal extends Modal {
                 btn
                     .setIcon('files')
                     .onClick(async () => {
-						let properties = ['openFile', 'dontAddToRecent'];
+						let properties = ['openFile', 'dontAddToRecent', 'treatPackageAsDirectory'];
 						let filePaths: string[] = window.electron.remote.dialog.showOpenDialogSync({
 							title: 'Pick the file to import', properties,
 							filters: [{ name, extensions }],
